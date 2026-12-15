@@ -7,6 +7,8 @@ no randomness, no clock.
 
 import os
 
+# The joke: punctual and prepared, just in yesterday's meeting link.
+# No alarm clock, no traffic, no oversleeping -- the modern missed call.
 LINE = (
     "Sorry I missed the 9 AM call: I joined yesterday's link, "
     "gave a flawless update to nobody, and only noticed at 9:14."
